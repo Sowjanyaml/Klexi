@@ -20,7 +20,7 @@
 </header>
 <main class="doc">
 
-<section lang="en">
+<section id="en" lang="en">
 <h1>Klexi support</h1>
 <p>Questions, a problem or an idea? Write to <a href="mailto:support@syncmykids.com">support@syncmykids.com</a>. We answer in English or German.</p>
 <h2>Frequent questions</h2>
@@ -32,7 +32,7 @@
 
 <hr>
 
-<section lang="de">
+<section id="de" lang="de">
 <h1>Hilfe zu Klexi</h1>
 <p>Fragen, ein Problem oder eine Idee? Schreiben Sie an <a href="mailto:support@syncmykids.com">support@syncmykids.com</a>. Wir antworten auf Deutsch oder Englisch.</p>
 <h2>Häufige Fragen</h2>
@@ -54,5 +54,7 @@
 </nav>
 </div>
 </footer>
+<!-- German browser: start at the German part. Nothing is stored. -->
+<script>(function(){try{if(location.hash)return;var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";if(/^de(-|$)/i.test(l))location.replace("#de");}catch(e){}})();</script>
 </body>
 </html>
