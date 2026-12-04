@@ -128,3 +128,7 @@ h3 { font-size: 24px; margin: 0; }
   .hero-art { padding-left: 28px; }
 }
 .doc section { padding: 0; }
+
+/* Apple's App Store badge: shown unchanged, at least 40 px high, with clear space of a quarter of its height */
+.store-badge { display: inline-block; padding: 14px 0; line-height: 0; border-radius: 10px; }
+.store-badge img { height: 56px; width: auto; display: block; }
